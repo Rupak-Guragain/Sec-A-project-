@@ -1,0 +1,73 @@
+.container {
+  background-color: lightcyan;
+  border: 2px solid grey;
+  width: 320px;
+  margin: 20px auto;
+  border-radius: 15px;
+  padding: 0 15px 70px 15px;
+  position: relative;
+  overflow: hidden;
+}
+
+.navbar {
+  background-color: aqua;
+  margin: 0 -15px 15px -15px;
+  padding: 10px;
+  text-align: center;
+  border-bottom: 2px solid grey;
+}
+
+.navbar h1 {
+  margin: 0;
+  font-size: 24px;
+}
+
+.a {
+  text-align: center;
+  background-color: lightcyan;
+  border: 2px solid grey;
+  padding: 15px;
+  border-radius: 15px;
+}
+
+.a h2 {
+  margin-top: 0;
+}
+
+ol {
+  list-style-position: inside;
+  padding: 0;
+}
+
+ol li {
+  border: 1px solid grey;
+  background-color: mintcream;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 10px;
+  text-align: left;
+}
+
+.edit-text {
+  border:1px solid grey;
+  border-radius:5px;
+  background-color: mintcream;
+  padding:1px;
+  margin: 15px 120px;
+  text-align: center;
+  color: black;
+}
+
+.plus {
+  width: 38px;
+  height: 38px;
+  border: 2px solid grey;
+  border-radius: 50%;
+  background-color: mintcream;
+  text-align: center;
+  font-size: 35px;
+  line-height: 50px;
+  position:absolute;
+  right: 20px;
+  bottom: 10px;
+}

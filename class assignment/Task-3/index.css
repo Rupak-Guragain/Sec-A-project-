@@ -1,0 +1,40 @@
+h1{
+  text-align: center;
+}
+.navbar{
+  text-align: center;
+}
+.navbar a{
+  color: white;
+  background: #2a5cb8;
+  padding: 8px 15px;
+  margin: 5px;
+  border-radius: 20px;
+}
+.home, .contact{
+  background: white;
+  border: 1px solid grey;
+  border-radius: 8px;
+  padding:10px;
+  margin: 10px 2px;
+  max-width: 500px;
+  box-shadow: 1px 2px 5px black;
+}
+.gallery{
+  background: white;
+  border: 1px solid grey;
+  border-radius: 8px;
+  padding:10px 0px 10px 15px;
+  margin: 10px 2px;
+  max-width: 500px;
+  box-shadow: 1px 2px 5px black;
+}
+.home{ background: powderblue; }
+.gallery{ background: #e6ffe6; }
+.contact{ background: #fff0d6; }
+
+img{
+  width: 150px;
+  height: 150px;
+  border-radius: 10px;
+}
