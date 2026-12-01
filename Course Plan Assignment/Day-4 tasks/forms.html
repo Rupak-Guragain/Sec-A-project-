@@ -10,8 +10,8 @@
 
 <form>
 
-<label for="name"> Name </label><br>
-<input type="text" placeholder="Enter your name" id="name" name="name" required>
+<label for="fullname">Full Name </label><br>
+<input type="text" placeholder="Enter your name" id="fullname" name="fullname" required>
 <br><br>
 
 <label for="email"> Email </label><br>
@@ -19,10 +19,11 @@
 <br><br>
 
 <label for="password"> Password </label><br>
-<input type="password" placeholder="Enter your password" id="password" name="password" required>
+<input type="password" placeholder="Enter strong password" id="password" name="password" required minlength="8">
 <br><br>
 
-<input type="submit" value="Submit">
+<input type="submit" value="Login">
+<input type="reset" value="Reset">
 
 </form>
 
