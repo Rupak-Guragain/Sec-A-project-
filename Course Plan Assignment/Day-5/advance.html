@@ -11,8 +11,9 @@
 
     <!-- main form tag-->
     <form>
-
-        <!-- radio button Example-->
+<fieldset>
+    <legend>College Information</legend>
+     <!-- radio button Example-->
         <label>Gender</label><br>
         <input type="radio" name="gender" value="male" required>Male
         <input type="radio" name="gender" value="female" required>Female
@@ -32,7 +33,11 @@
             <option value="bsc_csit" selected>BSc CSIT</option>
         </select>
 
-        <!-- hidden input-->
+</fieldset>
+       
+        <fieldset>
+            <legend>User Information</legend>
+            <!-- hidden input-->
         <input value="123456" name="userID" hidden>
         <br><br>
         <!-- text area-->
@@ -49,6 +54,7 @@
         <label> Select your age</label><br>
         <input id="age-slider" type="range" name="age" min="10" max="100" value="18">
         <output id="age-slider-out">40</output>
+        </fieldset>
         <br>
 
         <br><br>
