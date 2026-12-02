@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advance Form</title>
+</head>
+
+<body>
+
+    <!-- main form tag-->
+    <form>
+
+        <!-- radio button Example-->
+        <label>Gender</label><br>
+        <input type="radio" name="gender" value="male">Male
+        <input type="radio" name="gender" value="female">Female
+        <input type="radio" name="gender" value="other">Others
+        <br>
+        <label>Subject:</label><br>
+        <input type="checkbox" name="subject" value="math">Math
+        <input type="checkbox" name="subject" value="science">Science
+        <input type="checkbox" name="subject" value="social">Social
+        <br><br>
+
+        <!--dropdown-->
+        <label>Faculty</label><br>
+        <select name="faculty">
+            <option value="bba">BBA</option>
+            <option value="bca">BCA</option>
+            <option value="bsc_csit" selected>BSc CSIT</option>
+        </select>
+
+        <!-- hidden input-->
+        <input value="123456" name="userID" hidden>
+        <br><br>
+        <!-- text area-->
+        <label>Description</label><br>
+        <textarea rows="10" cols="40">The quick brown fox jumps over the lazy dog.</textarea>
+        <br><br>
+
+        <!-- file upload-->
+        <label> Upload Profile Picture </label> <br>
+        <input type="file" accept=".jpg, .png, .webp, .jpeg">
+        <br><br>
+
+        <!-- Age selector-->
+        <label> Select your age</label><br>
+        <input id="age-slider" type="range" name="age" min="10" max="100" value="18">
+        <output id="age-slider-out">40</output>
+        <br>
+
+        <br><br>
+        <input type="submit" value="Register">
+    </form>
+    <script>
+        let ageSlider = document.getElementById("age-slider")
+        console.log(ageSlider)
+        let ageSliderOut = document.getElementById("age-slider-out")
+        ageSlider.addEventListener("input", () => {
+            ageSliderOut.textContent = ageSlider.value
+        })
+    </script>
+</body>
+
+</html>
