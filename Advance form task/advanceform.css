@@ -1,6 +1,5 @@
-
 .form-container {
-    max-width: 700px;
+    max-width: 750px;
     margin: 0 auto;
     padding: 5px 20px;
     background-color: #FFFDF8;
@@ -121,4 +120,23 @@ td label i {
 small {
     font-size: 11px;
     color: #777777;
+}
+
+
+td {
+    vertical-align: middle;
+}
+
+td:first-child label {
+    display: inline-flex;
+    align-items: center;
+    white-space: nowrap;
+}
+
+td:first-child label i {
+    flex-shrink: 0;
+}
+
+input[type="color"] {
+    vertical-align: middle;
 }
