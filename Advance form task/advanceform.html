@@ -1,0 +1,242 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Task Form</title>
+    <link rel="stylesheet" href="advanceform.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body class="body">
+
+    <div class="form-container">
+        <h1 class="form-title"><i class="fa-solid fa-graduation-cap"></i>Student Task Form</h1>
+        <h2>HTML Forms Practice: Day-4 & Day-5</h2>
+        <form>
+
+            <!-- 1. Basic Inputs -->
+            <fieldset class="box1">
+                <legend>Basic Inputs</legend>
+                <!-- Using a table to organize form elements -->
+                <table>
+                    <tr>
+                        <td>
+                            <label><i class="fa-solid fa-user"></i>Full Name *</label>
+                        </td>
+                        <td>
+                            <input type="text" placeholder="Enter your full name" id="fullname" name="fullname"
+                                required><br>
+                            <small>Required.</small>
+                        </td>
+
+                    </tr>
+                    <tr>
+                        <td>
+                            <label><i class="fa-solid fa-lock"></i>Password *</label>
+                        </td>
+                        <td>
+                            <input type="password" placeholder="Enter a secure password" id="password" name="password"
+                                required minlength="6">
+                            <br><small>Required. Use at least 6 characters.</small>
+                        </td>
+                    </tr>
+
+
+                    <tr>
+                        <td>
+                            <label><i class="fa-solid fa-envelope"></i>Email Address *</label>
+                        </td>
+                        <td>
+                            <input type="email" placeholder="example@email.com" id="email" name="email" required>
+                            <br><small>Enter a valid email address (e.g., example@email.com).</small>
+                        </td>
+                    </tr>
+
+
+                    <tr>
+                        <td>
+                            <label><i class="fa-solid fa-calendar"></i>Age</label>
+                        </td>
+                        <td>
+                            <input type="number" id="age" name="age" placeholder="Enter your age" min="1" max="100">
+                            <br><small>Enter a number (e.g., 15, 20, 30).</small>
+                        </td>
+                    </tr>
+
+
+                    <tr>
+                        <td>
+                            <label><i class="fa-solid fa-phone"></i>Phone Number</label>
+                        </td>
+                        <td>
+                            <input type="tel" id="phone" name="phone" placeholder="+977 98XXXXXXXX">
+                            <br><small>Enter a valid phone number (e.g., +977 98XXXXXXXX).</small>
+                        </td>
+                    </tr>
+
+
+                    <tr>
+                        <td>
+                            <label><i class="fa-solid fa-link"></i>Portfolio URL</label>
+                        </td>
+                        <td>
+                            <input type="url" id="portfolio" name="portfolio" placeholder="https://yourwebsite.com">
+                            <br><small>URL must start with https:// (e.g., https://yourwebsite.com).</small>
+                        </td>
+                    </tr>
+
+                </table>
+
+            </fieldset>
+            <br>
+
+            <!-- 2. Advanced Form Elements -->
+            <fieldset class="box2">
+                <legend>Advanced Form Elements</legend>
+                <!-- Using a table to organize form elements -->
+                <table>
+
+                    <tr>
+                        <td>
+                            <!-- radio button Example -->
+                            <label><i class="fa-solid fa-venus-mars"></i>Gender</label>
+                        </td>
+                        <td>
+                            <input type="radio" name="gender" value="male">Male
+                            <input type="radio" name="gender" value="female">Female
+                            <input type="radio" name="gender" value="other">Other
+                        </td>
+
+                    </tr>
+                    
+
+                    <tr>
+                        <td>
+                            <!-- checkbox Example -->
+                            <label><i class="fa-solid fa-check-square"></i>Skills</label>
+                        </td>
+                        <td>
+                            <input type="checkbox" name="skills" value="html" id="html">
+                            <label for="html">HTML</label>
+                            <input type="checkbox" name="skills" value="css" id="css">
+                            <label for="css">CSS</label>
+                            <input type="checkbox" name="skills" value="javascript" id="javascript">
+                            <label for="javascript">JavaScript</label><br>
+                            <small>You can select one or more skills.</small>
+                        </td>
+                    </tr>
+                    
+
+                    <tr>
+
+                        <td>
+                            <!-- dropdown -->
+                            <label><i class="fa-solid fa-list"></i>Course Level</label>
+                        </td>
+
+                        <td>
+                            <select name="level">
+                                <option value="beginner">Beginner</option>
+                                <option value="intermediate">Intermediate</option>
+                                <option value="advanced">Advanced</option>
+                            </select>
+                        </td>
+
+                    </tr>
+                    
+
+                    <tr>
+                        <!-- text area -->
+                        <td>
+                            <label><i class="fa-solid fa-align-left"></i>About You</label>
+                        </td>
+                        <td>
+                            <textarea rows="4" cols="40" placeholder="Write a short introduction"></textarea>
+                            <br><small>Write 2-4 sentences about yourself (e.g., your interest, goals, etc.).</small>
+                        </td>
+                    </tr>
+                    
+
+                    <tr>
+
+                        <td>
+                            <!-- file upload -->
+                            <label><i class="fa-solid fa-file-upload"></i>Upload Assignment</label><br>
+                        </td>
+                        <td>
+                            <input type="file" accept=".html, .pdf, .zip">
+                            <br><small>Upload your assignment file (e.g., .html, .pdf, .zip).</small>
+        
+                        </td>
+                    </tr>
+
+                    <!-- hidden input -->
+                    <input name="assignment_id" value="HTML-D4D5" hidden>
+
+                    <tr>
+                        <td>
+                            <!-- date input -->
+                            <label><i class="fa-solid fa-calendar-days"></i>Date of Submission</label>
+                        </td>
+
+                        <td>
+                            <input type="date" name="date">
+                        </td>
+                        
+                    </tr>
+
+                   <tr>
+                     <td>
+                        <!-- range slider -->
+                    <label><i class="fa-solid fa-star"></i>Satisfaction Level</label>
+                     </td>
+
+                    <td>
+                        <input id="satisfaction-slider" type="range" name="satisfaction" min="1" max="10" value="7">
+                    <output id="satisfaction-slider-out">7 / 10</output>
+                    <br><small>Rate your satisfaction from 1 (lowest) to 10 (highest).</small>
+                    
+                    </td>
+                   </tr>
+
+                   <tr>
+                     <td>
+                        <label><i class="fa-solid fa-paint-brush"></i>Favorite Theme Color</label>
+                     </td>
+                     <td>
+                        <input type="color" name="color" value="olivedrab">
+                        <small>(Choose a color you like for a website theme.)</small>
+                     </td>
+                   </tr>
+
+                </table>
+
+            </fieldset>
+            <br>
+
+            <!-- 3. Form Buttons -->
+            <fieldset class="box3">
+                <legend>Form Buttons</legend>
+
+                <input type="submit" value="Submit" class="submit-button">
+                <input type="reset" value="Reset" class="reset-button">
+                <input type="button" value="Button" class="button">
+            </fieldset>
+
+        </form>
+    </div>
+    <script>
+        let satisfactionSlider = document.getElementById("satisfaction-slider")
+        let satisfactionSliderOut = document.getElementById("satisfaction-slider-out")
+        satisfactionSlider.addEventListener("input", () => {
+            satisfactionSliderOut.textContent = satisfactionSlider.value + " / 10"
+        })
+    </script>
+
+</body>
+
+</html>

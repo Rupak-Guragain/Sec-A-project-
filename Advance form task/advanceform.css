@@ -1,0 +1,124 @@
+
+.form-container {
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 5px 20px;
+    background-color: #FFFDF8;
+    border-radius: 8px;
+    border: 1px solid #B8C8B2;
+}
+
+fieldset.box1 {
+    border: 1px solid #B8C8B2;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    background-color: #F7F8F1;
+}
+
+fieldset.box2 {
+    border: 1px solid #B8C8B2;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    background-color: #F7F8F1;
+}
+
+fieldset.box3 {
+    border: 1px solid #B8C8B2;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    background-color: #F7F8F1;
+}
+
+h1 {
+    text-align: center;
+    color: #355E3B;
+    font-size: 24px;
+}
+
+h2 {
+    text-align: center;
+    color: #355E3B;
+    font-size: 12px;
+    margin: 20px 190px;
+    background-color: #DCEAD7;
+    border-radius: 5px;
+}
+
+.box1 legend,
+.box2 legend,
+.box3 legend {
+    font-weight: bold;
+    color: #355E3B;
+    background-color: #DCEAD7;
+    border-radius: 5px;
+}
+
+.submit-button {
+    background-color: #4B8B52;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-left: 3px;
+    margin-right: 152px;
+}
+
+.reset-button {
+    background-color: #D65A5A;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-right: 152px;
+}
+
+.button {
+    background-color: #397C78;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+table {
+    border-spacing: 5px 5px;
+}
+
+td:first-child {
+    width: 160px;
+    padding-right: 20px;
+}
+
+
+td label i {
+    display: inline-block;
+    width: 18px;
+    text-align: center;
+    color: #355E3B;
+    margin-right: 8px;
+    font-size: 13px;
+}
+
+
+.form-title i {
+    color: #4B8B52;
+    font-size: 24px;
+    margin-right: 10px;
+    vertical-align: middle;
+}
+
+.body {
+    background-color: #E8F0E5;
+}
+
+
+small {
+    font-size: 11px;
+    color: #777777;
+}
