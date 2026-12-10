@@ -1,0 +1,59 @@
+/*decendent selector*/
+/*div p*/
+/*space*/
+.container p {
+    color: red;
+}
+
+
+/*Child selector*/
+/*div > p*/
+/*>: direct child selector*/
+.card>p {
+    color: green;
+}
+
+/*Sibling selector*/
+/*div+p*/
+/*=: sibling selector*/
+h1+p {
+    color: blue;
+    font-size: 30px
+}
+
+/*General Sibling*/
+h4~p {
+    color: yellow;
+    font-size: 50px;
+}
+
+/*attribute selector*/
+/*div [attributename=value ]*/
+div[title="this is only thanku"] {
+    background-color: brown;
+    padding: 10px 20px;
+}
+
+/* hover effect*/
+.container2 {
+    height: 200px;
+    width: 200px;
+    background-color: aqua;
+    border-radius: 50px;
+    box-shadow: 4px 4px 8px;
+    padding: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 2s transform;
+    perspective: 500px;
+}
+
+.container2:hover {
+    transform: scale(1.5) rotate3d(1, 2, 1, 360deg);
+    font-size: 80px;
+    color: burlywood;
+    /*backgroung-color: darkorange*/
+    background: radial-gradient(red, purple, orange, blue);
+
+}
